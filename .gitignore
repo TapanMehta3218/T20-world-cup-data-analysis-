@@ -1,0 +1,33 @@
+# Block massive video files (screen records are too large for git and bloat the repo)
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Block large mockups and presentation files (too large and not part of the source code/dashboard)
+Mock-Up.pptx
+
+# Block course instructions and dashboard tips pdfs if you want, or keep them. Let's block them so your repo looks like your standalone project.
+Dashboarding-Tips.pdf
+Paramaeter-Scoping.pdf
+
+# Block older/intermediate Power BI dashboards to keep the final output clean
+Stage-2.pbix
+Stage-3.pbix
+t20_cric_1_power_query.pbix
+
+# Jupyter Notebook checkpoints & temp files
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Operating system files
+Thumbs.db
+db.ini
+desktop.ini
+.DS_Store
